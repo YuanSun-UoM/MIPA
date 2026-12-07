@@ -49,7 +49,7 @@ function cfg = config_MIPA()
                                      % Use 285 for ceilometer data.
                                      % Use 200 for lidar data.
                                      % Set lower values locally if needed.
-    cfg.stop_analysis_meters  = 3000; % ------------ Upper analysis limit [m]
+    cfg.stop_analysis_meters  = 7700; % ------------ Upper analysis limit [m]
                                        % Use 7000 for ceilometer data.
                                        % Use 10000 for lidar data.
                                        % Set to [] to disable altitude limits.
@@ -127,7 +127,7 @@ function cfg = config_MIPA()
 
 
     % Fallback value; overwritten by surface_altitude read from the NetCDF
-    cfg.surface_altitude = 27.4; % measurement site altitude above sea level [m]
+    cfg.surface_altitude = 30.4; % measurement site altitude above sea level [m]
 
 
 end
